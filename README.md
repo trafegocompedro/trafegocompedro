@@ -19,6 +19,7 @@ Aqui no GitHub eu publico ferramentas que uso no dia a dia para trabalhar com **
 | --- | --- |
 | [media-review-panel](https://github.com/trafegocompedro/media-review-panel) | Painel lateral para o Claude Code que mostra tudo o que a IA lê ao analisar contas de anúncios: contas, níveis, períodos, gráficos e a conferência de cada número |
 | [painel-de-agentes](https://github.com/trafegocompedro/painel-de-agentes) | Painel em português que acompanha os subagentes do Claude Code: progresso, tempo e custo |
+| [muito-texto-nem-vou-ler](https://github.com/trafegocompedro/muito-texto-nem-vou-ler) | Resumo curto no fim de toda resposta longa do Claude, em português, no estilo TL;DR das melhores newsletters. Mod e skill, com o comando /tldr para ajustar |
 
 ---
 
