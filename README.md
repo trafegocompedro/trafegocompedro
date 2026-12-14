@@ -21,6 +21,7 @@ Aqui no GitHub eu publico ferramentas que uso no dia a dia para trabalhar com **
 | [painel-de-agentes](https://github.com/trafegocompedro/painel-de-agentes) | Painel em português que acompanha os subagentes do Claude Code: progresso, tempo e custo |
 | [muito-texto-nem-vou-ler](https://github.com/trafegocompedro/muito-texto-nem-vou-ler) | Resumo curto no fim de toda resposta longa do Claude, em português, no estilo TL;DR das melhores newsletters. Mod e skill, com o comando /tldr para ajustar |
 | [pagina-de-links](https://github.com/trafegocompedro/pagina-de-links) | Skill do Claude que cria uma página de links, no estilo Linktree, com foto, cores e botões. Antes de criar uma área de login, ela para e explica os riscos |
+| [skill-certa](https://github.com/trafegocompedro/skill-certa) | Skill do Claude que entende o seu problema, acha a skill pronta e confere a segurança antes de sugerir |
 
 ---
 
